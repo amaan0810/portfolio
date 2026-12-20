@@ -4,23 +4,36 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Amaan Ansari | Full Stack Python Developer</title>
-  <meta name="description" content="Amaan Ansari: Full Stack Python Developer in Pune building healthcare platforms with Django, FastAPI, React and GenAI (RAG, LangGraph)." />
-  <meta property="og:title" content="Amaan Ansari | Full Stack Python Developer" />
-  <meta property="og:description" content="Django, FastAPI, React and GenAI. Building healthcare platforms in Pune." />
+  <meta name="description" content="Amaan Ansari: Full Stack Python Developer in Pune building scalable web apps, real-time systems and GenAI features with Django, FastAPI, React, RAG and LangGraph." />
+  <meta property="og:title" content=
+  "Amaan Ansari | Full Stack Python Developer" />
+  <meta property="og:description" content="Full Stack Python Developer: Django, FastAPI, React and GenAI. Scalable web apps, real-time systems and AI features." />
   <meta name="theme-color" content="#0b1120" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b74de'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png" />
+  <link rel="apple-touch-icon" href="images/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body class="loading">
+  <noscript><style>.loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-logo"><img src="images/logo.jpg" alt="" /></div>
+    <div class="loader-bar"><span></span></div>
+    <div class="loader-count" id="loaderCount">0%</div>
+  </div>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span></span></div>
   <div class="progress" aria-hidden="true"></div>
   <canvas id="bg" aria-hidden="true"></canvas>
 
   <!-- Navigation -->
   <header class="nav" id="nav">
-    <a href="#home" class="logo" aria-label="Home"><span>AA</span></a>
+    <a href="#home" class="logo" aria-label="Amaan Ansari, home"><span class="logo-orb"><img src="images/logo.jpg" alt="" width="48" height="48" /></span></a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
@@ -39,17 +52,17 @@
     <!-- Hero -->
     <section class="hero" id="home">
       <div class="hero-inner">
-        <p class="hello reveal">Hi, my name is</p>
-        <h1 class="name reveal">Amaan Ansari<span class="dot">.</span></h1>
+        <p class="hello reveal">Hi, my name is <span class="wave" aria-hidden="true">👋</span></p>
+        <h1 class="name">Amaan Ansari<span class="dot">.</span></h1>
         <h2 class="role reveal">I build <span class="typed" id="typed" aria-live="polite"></span><span class="caret" aria-hidden="true">|</span></h2>
         <p class="intro reveal">
-          Full Stack Python Developer in Pune with 2 years of experience building healthcare and
-          productivity platforms with <strong>Django</strong>, <strong>FastAPI</strong> and <strong>React</strong>,
-          plus hands-on GenAI work with <strong>RAG</strong> and <strong>LangGraph</strong>.
+          Full Stack Python Developer in Pune with 2 years of experience building scalable web apps,
+          real-time systems and AI-powered products with <strong>Django</strong>, <strong>FastAPI</strong> and
+          <strong>React</strong>, plus hands-on GenAI work with <strong>RAG</strong> and <strong>LangGraph</strong>.
         </p>
         <div class="cta reveal">
-          <a href="#projects" class="btn">View my work</a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          <a href="#projects" class="btn magnetic">View my work</a>
+          <a href="#contact" class="btn btn-ghost magnetic">Get in touch</a>
         </div>
         <ul class="socials reveal">
           <li><a href="https://github.com/amaan0810" target="_blank" rel="noopener" aria-label="GitHub">
@@ -65,28 +78,19 @@
       </div>
       <div class="hero-visual" aria-hidden="true">
         <div class="hv-glow"></div>
-        <div class="ring ring-1">
-          <div class="sat" style="--a:0deg"><span class="chip">🐍 Python</span></div>
-          <div class="sat" style="--a:90deg"><span class="chip">⚡ FastAPI</span></div>
-          <div class="sat" style="--a:180deg"><span class="chip">🟢 Django</span></div>
-          <div class="sat" style="--a:270deg"><span class="chip">⚛️ React</span></div>
-        </div>
-        <div class="ring ring-2">
-          <div class="sat" style="--a:30deg"><span class="chip">🐘 PostgreSQL</span></div>
-          <div class="sat" style="--a:102deg"><span class="chip">🧠 LangGraph</span></div>
-          <div class="sat" style="--a:174deg"><span class="chip">🐳 Docker</span></div>
-          <div class="sat" style="--a:246deg"><span class="chip">🔴 Redis</span></div>
-          <div class="sat" style="--a:318deg"><span class="chip">🔎 RAG</span></div>
-        </div>
-        <div class="core">
-          <div class="core-inner">&lt;/&gt;</div>
-        </div>
+        <div class="globe" id="globe"></div>
         <div class="float-card fc-1"><span class="live"></span>Open to work</div>
-        <div class="float-card fc-2"><strong>2 yrs</strong> building for healthcare</div>
+        <div class="float-card fc-2"><strong>2 yrs</strong> shipping full-stack apps</div>
         <div class="float-card fc-3"><code>200 OK</code> · API ready</div>
       </div>
       <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
     </section>
+
+    <!-- Tech marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-row"><div class="marquee-track"><span>Python</span><span>Django</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>LangGraph</span><span>RAG</span><span>Redis</span><span>Celery</span><span>Docker</span><span>AWS</span></div></div>
+      <div class="marquee-row reverse"><div class="marquee-track"><span>WebSockets</span><span>OpenAI</span><span>Anthropic</span><span>Weaviate</span><span>Tailwind CSS</span><span>TanStack Query</span><span>GitHub Actions</span><span>Django Channels</span><span>MongoDB</span><span>Deepgram</span></div></div>
+    </div>
 
     <!-- About -->
     <section id="about" class="section">
@@ -98,19 +102,19 @@
             December 2024 and moved to a full-time role in March 2025.
           </p>
           <p>
-            Most of my work is on <strong>healthcare products</strong>: remote patient monitoring, prior
-            authorization and AI-assisted medical coding. I work across the stack, from PostgreSQL schemas and
-            REST APIs to real-time WebSocket features and React interfaces.
+            I build <strong>end-to-end products</strong> for clients across different domains, from SaaS
+            productivity tools to large data-driven platforms. I work across the whole stack: PostgreSQL schemas,
+            REST APIs, background jobs, real-time WebSocket features and React interfaces.
           </p>
           <p>
-            Recently I've been building <strong>GenAI features</strong>: a RAG pipeline that predicts ICD-10 and
-            CPT codes from clinical notes, and chat features built with LangGraph.
+            Recently I've been building <strong>GenAI features</strong>: RAG pipelines that ground LLM answers in
+            real data, speech-to-text workflows, and AI chat assistants built with LangGraph.
           </p>
         </div>
         <div class="stats">
           <div class="stat reveal"><span class="stat-num" data-count="2">0</span><span class="stat-plus">yrs</span><p>Experience</p></div>
           <div class="stat reveal"><span class="stat-num" data-count="3">0</span><span class="stat-plus">+</span><p>Client products</p></div>
-          <div class="stat reveal"><span class="stat-num" data-count="4">0</span><span class="stat-plus"></span><p>Healthcare &amp; SaaS projects</p></div>
+          <div class="stat reveal"><span class="stat-num" data-count="4">0</span><span class="stat-plus"></span><p>Production projects</p></div>
           <div class="stat reveal"><span class="stat-num" data-count="8">0</span><span class="stat-plus">.17</span><p>B.E. CGPA</p></div>
         </div>
       </div>
@@ -195,24 +199,24 @@
         <article class="project reveal tilt featured" data-tags="genai backend frontend">
           <div class="project-top"><span class="badge">Featured · GenAI</span></div>
           <h3>InstantAuth</h3>
-          <p class="project-sub">Healthcare prior-authorization platform with a GenAI engine</p>
+          <p class="project-sub">AI workflow-automation platform with a RAG-powered GenAI engine</p>
           <ul class="ticks">
-            <li>AI clinical documentation pipeline: doctor–patient conversations are transcribed with Deepgram (speaker diarization), turned into a SOAP note, and used to predict ICD-10 and CPT codes.</li>
-            <li>RAG pipeline for ICD-10 and CPT/HCPCS coding: Celery ingests code sets, OpenAI embeddings go into Weaviate, and the LLM picks only from retrieved codes, so it can't invent codes.</li>
-            <li>E/M level prediction with decision-tree prompts and Pydantic structured outputs, plus insurance-aware CPT/HCPCS coding by payer.</li>
-            <li>Chat features that tell providers whether prior authorization is required.</li>
+            <li>Speech-to-insight pipeline: conversations are transcribed with Deepgram (speaker diarization), summarised into structured notes by an LLM, and classified automatically.</li>
+            <li>RAG pipeline: Celery ingests large reference datasets, OpenAI embeddings go into Weaviate, and the LLM answers only from retrieved records, so it can't hallucinate results.</li>
+            <li>Rule-driven LLM decisions with decision-tree prompts and Pydantic structured outputs for reliable, typed results.</li>
+            <li>LangGraph chat assistant that answers users' questions about their requests in real time.</li>
             <li>FastAPI services with JWT role-based access, React dashboards with live WebSocket updates, Celery/Redis retry jobs, and GitHub Actions CI/CD.</li>
           </ul>
           <ul class="tags"><li>FastAPI</li><li>LangGraph</li><li>OpenAI</li><li>Anthropic</li><li>Deepgram</li><li>Weaviate</li><li>React</li><li>PostgreSQL</li><li>Celery</li></ul>
         </article>
 
         <article class="project reveal tilt" data-tags="backend frontend">
-          <div class="project-top"><span class="badge">Healthcare</span></div>
+          <div class="project-top"><span class="badge">Real-time</span></div>
           <h3>Frontline Health</h3>
-          <p class="project-sub">Remote patient monitoring platform</p>
+          <p class="project-sub">Real-time remote monitoring and messaging platform</p>
           <ul class="ticks">
-            <li>Django/DRF backend APIs serving 3 client apps: patient, doctor and care coordinator.</li>
-            <li>Vitals pipeline with per-patient thresholds and red/amber/green triage alerts.</li>
+            <li>Django/DRF backend APIs serving 3 client apps with role-based access.</li>
+            <li>Data-ingestion pipeline with per-user thresholds and red/amber/green alerting.</li>
             <li>Real-time chat (Channels + React) with read receipts, typing indicators, presence and search.</li>
             <li>Async notifications (in-app, WebSocket, Firebase push) with Celery and Redis.</li>
             <li>Audit logging, an escalation workflow with timed follow-ups, and KPI dashboards.</li>
@@ -247,10 +251,11 @@
     <!-- Contact -->
     <section id="contact" class="section contact">
       <h2 class="section-title center reveal"><span class="num">06.</span> Get in touch</h2>
+      <p class="contact-big reveal">Let's build something <span class="grad-text">great</span> together.</p>
       <p class="reveal">I'm open to backend and full-stack Python roles in Pune or remote. If you'd like to talk, my inbox is open.</p>
       <div class="contact-actions reveal">
-        <a href="mailto:amaan.ansari2080@gmail.com" class="btn">Say hello</a>
-        <button class="btn btn-ghost" id="copyEmail" data-email="amaan.ansari2080@gmail.com">Copy email</button>
+        <a href="mailto:amaan.ansari2080@gmail.com" class="btn magnetic">Say hello</a>
+        <button class="btn btn-ghost magnetic" id="copyEmail" data-email="amaan.ansari2080@gmail.com">Copy email</button>
       </div>
     </section>
   </main>
